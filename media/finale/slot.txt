@@ -1,0 +1,4 @@
+photo-01.jpg 至 photo-60.jpg，每张显示十秒。
+song.mp3
+
+姓名请填写在 media/captions.js 中。

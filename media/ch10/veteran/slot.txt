@@ -1,0 +1,7 @@
+第10章：老兵的故事
+
+photo-1.jpg   一张肖像
+audio.mp3     录音
+video.mp4
+
+姓名和文字请填写在 media/captions.js 中。
